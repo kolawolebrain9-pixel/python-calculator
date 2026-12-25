@@ -8,6 +8,7 @@ import app
 
 
 def main():
+    """Delegate execution to the interactive calculator in app.py."""
     app.main()
 
 
